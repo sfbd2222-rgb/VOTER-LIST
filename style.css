@@ -1,0 +1,20 @@
+* { box-sizing: border-box; font-family: system-ui, -apple-system, "Noto Sans Bengali", sans-serif; }
+body { margin: 0; background: #f4f6f9; color: #1e293b; }
+.header { background: #0f172a; color: #fff; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; }
+.header h1 { margin: 0 0 4px; font-size: 1.25rem; }
+.header p { margin: 0; font-size: 0.9rem; color: #cbd5e1; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; }
+select, input { padding: 8px 12px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 0.95rem; background: #fff; color: #0f172a; }
+input { min-width: 220px; }
+.container { max-width: 1100px; margin: 18px auto; padding: 0 16px; }
+.status-bar { margin-bottom: 12px; font-size: 0.9rem; color: #475569; }
+.voter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+.voter-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; }
+.voter-top { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 6px; }
+.badge { font-size: 0.78rem; padding: 2px 8px; border-radius: 999px; background: #e2e8f0; }
+.badge.female { background: #fce7f3; color: #9d174d; }
+.badge.male { background: #dbeafe; color: #1e40af; }
+.meta { font-size: 0.88rem; line-height: 1.5; color: #334155; }
+.actions { margin-top: 10px; display: flex; gap: 6px; }
+.actions button { flex: 1; padding: 6px 8px; border-radius: 6px; border: 1px solid #cbd5e1; background: #f8fafc; cursor: pointer; font-size: 0.82rem; }
+.actions button.active { background: #16a34a; color: #fff; border-color: #16a34a; }

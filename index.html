@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ভোটার তালিকা পোর্টাল</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1 id="siteTitle">ভোটার অনুসন্ধান ও ব্যবস্থাপনা</h1>
+      <p id="summaryText">ডেটা লোড হচ্ছে...</p>
+    </div>
+    <div class="controls">
+      <select id="wardSelect" aria-label="ওয়ার্ড নির্বাচন"></select>
+      <select id="genderFilter" aria-label="লিঙ্গ ফিল্টার">
+        <option value="all">সব ভোটার</option>
+        <option value="পুরুষ">পুরুষ</option>
+        <option value="মহিলা">মহিলা</option>
+      </select>
+      <input type="search" id="searchInput" placeholder="নাম, ভোটার নং বা পিতা দিয়ে খুঁজুন..." />
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="statusBar" class="status-bar"></div>
+    <div id="voterList" class="voter-grid"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
